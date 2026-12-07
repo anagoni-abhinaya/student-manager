@@ -3,7 +3,7 @@ db = sqlite3.connect("student.db")
 db.execute("""CREATE TABLE IF NOT EXISTS student (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
 db.commit()
 while True:
-    print("1.Add 2.view 3.search 4.Exit")
+    print("1.Add 2.View 3.Search 4.Update 5.Delete 6.Exit")
     choice = input("choose: ")
     if choice == "1":
         name = input("Name: ")
